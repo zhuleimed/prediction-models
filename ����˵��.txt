@@ -1,0 +1,24 @@
+# 显示帮助信息
+python 20251216_SBJJ_main_01.py help
+
+# 手动训练模型
+python 20251216_SBJJ_main_01.py train
+
+# 手动执行预测
+python 20251216_SBJJ_main_01.py predict
+
+# 检查并重新训练模型（如果需要）
+python 20251216_SBJJ_main_01.py retrain
+
+# 启动定时任务模式
+python 20251216_SBJJ_main_01.py schedule
+
+# 启动交互模式（默认）
+python 20251216_SBJJ_main_01.py
+
+
+# 使用默认配置训练模型
+python 20251221_SBJJ_ZCXLJ_main_02.py train
+
+# 使用特定特征选择策略训练
+python 20251221_SBJJ_ZCXLJ_main_02.py train svm --feature-strategy top_k --feature-ratio 0.8
